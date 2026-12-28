@@ -6,11 +6,12 @@
 ![Latexmk Badge](https://img.shields.io/badge/Latexmk-gray)
 ![just Badge](https://img.shields.io/badge/just-1d1f21)
 
+_*This template aims to streamline the writing of digital assignments.*_
+
 ![banner](./docs/banner.png)
 
-An in-official Latex template for TU Vienna assignments. Take a look at the [example](https://github.com/Smonman/tuwien-assignment-template/blob/main/example.pdf).
-
-_This Latex template aims to streamline the writing of digital assignments._
+An in-official Latex template for TU Wien assignments.
+Take a look at the [example](./example.pdf)!
 
 ## Why should I use this template?
 
@@ -79,7 +80,11 @@ This template loads a bunch of other packages:
 
 ### Exercises and Solutions
 
-`exercise` is an environment for the exercises, including the solutions. Exercises are numbered within a `section`. The idea is, that each section represents a singe exercise sheet. Inside this `exercise` environment multiple `solution` environments can be declared. These are numbered within the parent exercise environment.
+The `exercise` is an environment for the exercises that include solutions.
+Exercises are numbered within a `section`.
+The idea is, that each section represents a singe exercise sheet.
+Inside this `exercise` environment multiple `solution` environments can be declared.
+These are numbered within the parent exercise environment.
 
 If you don't want to number the exercises according to the section, just use this macro:
 
@@ -118,38 +123,41 @@ at the top inside the corresponding `exercise` environment. In this case, the en
 
 ### Math
 
-The packages [`amsmath`](https://ctan.org/pkg/amsmath), `amssymb`, [`mathtools`](https://ctan.org/pkg/mathtools) and [`amsthm`](https://ctan.org/pkg/amsthm) are already supplied via the template. Writing proofs and theorems can be done easily via the environments provided by the `amsthm` package. Take a look at [this guide](https://de.overleaf.com/learn/latex/Theorems_and_proofs) for more details.
+The packages `amsmath`, `amssymb`, `mathtools` and `amsthm` are already supplied via the template.
+Writing proofs and theorems can be done easily via the environments provided by the `amsthm` package.
+Take a look at [this guide](https://de.overleaf.com/learn/latex/Theorems_and_proofs) for more details.
 
 Moreover, some math-related commands are changed or added:
 
-| command | has starred version | description |
-| --- | --- | --- |
-| `\ceil{}` | yes | |
-| `\floor{}` | yes | |
-| `\abs{}` | yes | |
-| `\norm{}` | yes | |
-| `\mset{}` | yes | creates a simple set |
-| `\msetmid{}{}` | yes | creates a simple set with a mid symbol |
-| `\mtuple{}` | yes | creates a simple tuple |
-| `\appliesto` | no | creates a comma with spacing |
-| `\definedas` | no | creates a colon with an equal sign |
-| `\ltrue` | no | alias for verum |
-| `\lfalse` | no | alias for falsum |
-| `\lxor` | no | alias for `otimes` |
-| `\intervaloo` | no | interval (open, open) |
-| `\intervaloc` | no | interval (open, closed) |
-| `\intervalco` | no | interval (closed, open) |
-| `\intervalcc` | no | interval (closed, closed) |
+| Command        | Starred? | Description                            |
+| ---            | ---      | ---                                    |
+| `\ceil{}`      | yes      |                                        |
+| `\floor{}`     | yes      |                                        |
+| `\abs{}`       | yes      |                                        |
+| `\norm{}`      | yes      |                                        |
+| `\mset{}`      | yes      | creates a simple set                   |
+| `\msetmid{}{}` | yes      | creates a simple set with a mid symbol |
+| `\mtuple{}`    | yes      | creates a simple tuple                 |
+| `\appliesto`   | no       | creates a comma with spacing           |
+| `\definedas`   | no       | creates a colon with an equal sign     |
+| `\ltrue`       | no       | alias for verum                        |
+| `\lfalse`      | no       | alias for falsum                       |
+| `\lxor`        | no       | alias for `otimes`                     |
+| `\intervaloo`  | no       | interval (open, open)                  |
+| `\intervaloc`  | no       | interval (open, closed)                |
+| `\intervalco`  | no       | interval (closed, open)                |
+| `\intervalcc`  | no       | interval (closed, closed)              |
 
-| environment | description |
-| --- | --- |
+| Environment  | Description                                                       |
+| ---          | ---                                                               |
 | `conditions` | is an environment to list mathematical conditions or explanations |
 
-For more details regarding Latex in general take a look at this [cheatsheet](https://de.overleaf.com/latex/templates/a-quick-guide-to-latex/fghqpfgnxggz).
+For more details regarding Latex in general take a look at [this cheat sheet](https://de.overleaf.com/latex/templates/a-quick-guide-to-latex/fghqpfgnxggz).
 
 ### Language
 
-The package [`babel`](https://ctan.org/pkg/babel) is used for language support. With the standard being English. Additionally, the package [`csquotes`](https://ctan.org/pkg/csquotes) is imported, for correct quotes based on the primary language selected via `babel`.
+The package `babel` is used for language support. With the standard being English.
+Additionally, the package `csquotes` is imported, for correct quotes based on the primary language selected via `babel`.
 
 You can change the language associated with the document by changing this line right after the beginning of the document:
 
