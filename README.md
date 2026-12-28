@@ -1,5 +1,13 @@
 # tuwien-assignment-template
 
+![GitHub Release Badge](https://img.shields.io/github/v/release/Smonman/tuwien-assignment-template)
+![Overleaf Badge](https://img.shields.io/badge/Overleaf-046530)
+![Visual Studio Code Badge](https://img.shields.io/badge/Visual%20Studio%20Code-0078d4)
+![Latexmk Badge](https://img.shields.io/badge/Latexmk-gray)
+![just Badge](https://img.shields.io/badge/just-1d1f21)
+
+![banner](./docs/banner.png)
+
 An in-official Latex template for TU Vienna assignments. Take a look at the [example](https://github.com/Smonman/tuwien-assignment-template/blob/main/example.pdf).
 
 _This Latex template aims to streamline the writing of digital assignments._
@@ -10,7 +18,13 @@ Writing assignments isn't necessarily a joyful activity. Out of a need to reduce
 
 ## How do I use this template?
 
-Download the latest version of this template from the [release page](https://github.com/Smonman/tuwien-assignment-template/releases). When using [Overleaf](https://www.overleaf.com/project) press "New Project" > "Upload Project" and select the downloaded ZIP archive.
+### Overleaf
+
+Download the latest version of this template from the [release page](https://github.com/Smonman/tuwien-assignment-template/releases). Then on [Overleaf](https://www.overleaf.com/project) click "New Project" > "Upload Project" and select the downloaded ZIP archive.
+
+### Visual Studio Code with TeXStudio
+
+You can simly download this template from the [release page](https://github.com/Smonman/tuwien-assignment-template/releases), and open the whole folder after extracting in VS Code.
 
 ## What can this template do?
 
@@ -18,48 +32,50 @@ This template comes with a sleek design that is kept closely to the original Lat
 
 This template loads a bunch of other packages:
 
-- `ifdraft`
-- `geometry`
-- `scrlayer-scrpage`
-- `lmodern`
-- `inputenc`
-- `fontenc`
-- `babel`
-- `csquotes`
-- `iflang`
-- `ifthen`
-- `amsfonts`
-- `amsmath`
-- `amssymb`
-- `mathtools`
-- `amsthm`
-- `cancel`
-- `siunitx`
-- `microtype`
-- `enumitem`
-- `graphicx`
-- `array`
-- `xcolor`
-- `fp`
-- `booktabs`
-- `tabularx`
-- `xltabular`
-- `nicematrix`
-- `multirow`
-- `makecell`
-- `listings`
-- `pgfkeys`
-- `tikz`
-- `varwidth`
-- `float`
-- `subcaption`
-- `chngcntr`
-- `tcolorbox`
-- `placeins`
-- `hyperref`
-- `hyperxmp`
-- `glossaries`
-- `glossaries-ext`
+| Package            | Reason | Link |
+| ---                | ---    | --- |
+| `ifdraft`          | conditional statements based on the `draft` flag | <https://ctan.org/pkg/ifdraft> |
+| `geometry`         | page layout | <https://ctan.org/pkg/geometry> |
+| `scrlayer-scrpage` | interface for defining page styles for KOMA-script documents | <https://ctan.org/pkg/scrlayer-scrpage> |
+| `lmodern`          | use _Latin Modern_ font, which is a version of the default _Computer Modern_ font, that is optimized for PDFs | <https://ctan.org/pkg/lmodern> |
+| `inputenc`         | input encoding | <https://ctan.org/pkg/inputenc> |
+| `fontenc`          | font encoding | <https://ctan.org/pkg/fontenc> |
+| `babel`            | language | <https://ctan.org/pkg/babel> |
+| `csquotes`         | automatic quoting based on language | <https://ctan.org/pkg/csquotes> |
+| `iflang`           | conditional statements based on selected language | <https://ctan.org/pkg/iflang> |
+| `ifthen`           | generic conditional statements | <https://ctan.org/pkg/ifthen> |
+| `amsfonts`         | math font | <https://ctan.org/pkg/amsfonts> |
+| `amsmath`          | extensive math typesetting | <https://ctan.org/pkg/amsmath> |
+| `amssymb`          | more math symbols | |
+| `mathtools`        | more math typesetting macros for beautiful math | <https://ctan.org/pkg/mathtools> |
+| `amsthm`           | create math theorems | <https://ctan.org/pkg/amsthm> |
+| `cancel`           | to show terms cancelling out in equations | <https://ctan.org/pkg/cancel> |
+| `siunitx`          | units and large number handling | <https://ctan.org/pkg/siunitx> |
+| `microtype`        | improves the spacing between words and letters | <https://ctan.org/pkg/microtype> |
+| `enumitem`         | provides more flexibility for enumerations, especially horizontal lists | <https://ctan.org/pkg/enumitem> |
+| `graphicx`         | graphics (images) | <https://ctan.org/pkg/graphicx> |
+| `array`            | extension of array and tabular environments | <https://ctan.org/pkg/array> |
+| `xcolor`           | colors | <https://ctan.org/pkg/xcolor> |
+| `fp`               | fixed point arithmetic | <https://ctan.org/pkg/fp> |
+| `booktabs`         | better table design | <https://ctan.org/pkg/booktabs> |
+| `tabularx`         | better table layout | <https://ctan.org/pkg/tabularx> |
+| `xltabular`        | `tabularx`-like tables over multiple pages | <https://ctan.org/pkg/xltabular> |
+| `nicematrix`       | better matrices | <https://ctan.org/pkg/nicematrix> |
+| `multirow`         | allow multi-row cells | <https://ctan.org/pkg/multirow> |
+| `makecell`         | table cell configuration | <https://ctan.org/pkg/makecell> |
+| `listings`         | code listings | <https://ctan.org/pkg/listings> |
+| `pgfkeys`          | PGF keys for custom commands with key-value arguments | <https://ctan.org/pkg/pgfkeys> |
+| `tikz`             | TikZ to draw diagrams | <https://ctan.org/pkg/tikz> |
+| `varwidth`         | variable width mini-page | <https://ctan.org/pkg/varwidth> |
+| `float`            | better control over floating objects | <https://ctan.org/pkg/float> |
+| `subcaption`       | for sub-figures | <https://ctan.org/pkg/subcaption> |
+| `chngcntr`         | better counter macros | <https://ctan.org/pkg/chngcntr> |
+| `tcolorbox`        | text boxes | <https://ctan.org/pkg/tcolorbox> |
+| `placeins`         | provides `\FloatBarrier` | <https://ctan.org/pkg/placeins> |
+| `hyperref`         | for links and references | <https://ctan.org/pkg/hyperref> |
+| `hyperxmp`         | to modify PDF metadata (together with `hyperref`) | <https://ctan.org/pkg/hyperxmp> |
+| `glossaries`       | to produce glossaries | <https://ctan.org/pkg/glossaries> |
+| `glossaries-extra` | more glossaries macros, used in conjunction with `glossaries` | <https://ctan.org/pkg/glossaries-extra> |
 
 ### Exercises and Solutions
 
@@ -135,7 +151,7 @@ For more details regarding Latex in general take a look at this [cheatsheet](htt
 
 The package [`babel`](https://ctan.org/pkg/babel) is used for language support. With the standard being English. Additionally, the package [`csquotes`](https://ctan.org/pkg/csquotes) is imported, for correct quotes based on the primary language selected via `babel`.
 
-You can change the language associated with the document by changing this line right after the begining of the document:
+You can change the language associated with the document by changing this line right after the beginning of the document:
 
 ```tex
 \selectlanguage{english}
@@ -156,6 +172,46 @@ command.
 ### Header
 
 The author, Matrikel-Number, date, title and subtitle are optional, and default to an empty string.
+
+## Develop
+
+This project contains a `justfile` that compiles useful commands when developing. To use it, you have to have [`just`](https://just.systems/man/en/introduction.html) installed on your system.
+
+Furthermore, development requires the following installed tools:
+
+- [`Latexmk`](https://miktex.org/packages/latexmk)
+- [`makeglossaries`](https://miktex.org/packages/glossaries)
+- [`latexindent`](https://miktex.org/packages/latexindent)
+
+Which are all available through [`MikTeX`](https://miktex.org/). I would recommend using `MikTeX` as it is probably the most comfortable choice to develop LaTeX locally.
+
+### Useful commands
+
+You can see all `just` targets by simply calling
+
+```powershell
+just
+```
+
+You can format and build either the main file or the example by calling
+
+```powershell
+just fmt
+just build
+
+just fmt example
+just build example
+```
+
+respectively.
+
+To produce a new release, use:
+
+```powershell
+just release <version>
+```
+
+Make sure to update the metadata in the first lines of `tuwienassignment.sty`.
 
 ## Changelog
 
